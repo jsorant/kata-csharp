@@ -1,10 +1,17 @@
 ﻿namespace NUnitTests;
 
-public class Tests
+public class RomanNumeralsTest
 {
     [Test]
-    public void Test1()
+    [TestCase(1, "I")]
+    [TestCase(2, "II")]
+    [TestCase(3, "III")]
+    [TestCase(4, "IV")]
+    [TestCase(5, "V")]
+    [TestCase(6, "VI")]
+    [TestCase(7, "VII")]
+    public void ShouldConvertToRoman(int arabic, string expectedRoman)
     {
-        Assert.That(1+2, Is.EqualTo(3));
+        Assert.That(RomanNumerals.ToRoman(arabic), Is.EqualTo(expectedRoman));
     }
 }
