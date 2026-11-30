@@ -1,10 +1,10 @@
 ﻿using FluentAssertions;
 
-namespace NUnitTests;
+namespace Tests;
 
-public class Tests
+public class FluentAssertionsTests
 {
-    [Test]
+    [Fact]
     public void Test1()
     {
         const int addition = 1 + 2;
