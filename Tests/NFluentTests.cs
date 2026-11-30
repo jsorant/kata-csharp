@@ -1,10 +1,10 @@
 using NFluent;
 
-namespace NUnitTests;
+namespace Tests;
 
 public class NFluentTests
 {
-    [Test]
+    [Fact]
     public void Test1()
     {
         const int addition = 1 + 2;
