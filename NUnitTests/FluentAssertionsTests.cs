@@ -2,7 +2,7 @@
 
 namespace NUnitTests;
 
-public class Tests
+public class FluentAssertionsTests
 {
     [Test]
     public void Test1()
